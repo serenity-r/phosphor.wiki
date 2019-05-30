@@ -100,7 +100,6 @@ dock.addWidget(y3, {mode: 'tab-after', ref: y2});
 
 // Set layout: Here is how you specify relative sizes for widgets within a panel
 var layout = dock.saveLayout();
-console.log(layout);
 
 var panels: DockLayout.AreaConfig[] = (layout.main as DockLayout.ISplitAreaConfig).children;
 var sizes: number[] = (panels[0] as DockLayout.ISplitAreaConfig).sizes;
